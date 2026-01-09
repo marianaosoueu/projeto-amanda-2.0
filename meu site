@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Para a Amanda.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Lacinhos -->
+    <div class="lacinho topo-esq">🎀</div>
+    <div class="lacinho topo-dir">🎀</div>
+    <div class="lacinho baixo-esq">🎀</div>
+    <div class="lacinho baixo-dir">🎀</div>
+
+    <div class="container">
+        <h1>Eu amo você!</h1>
+        <p>
+            Fiz esse site só pra te lembrar<br>
+            do quanto você é importante pra mim.
+        </p>
+
+        <button onclick="mostrarAmor()">Clica aqui. . .</button>
+
+        <div id="mensagem" class="mensagem">
+            Eu te amo mais do que tudo!
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 400px;
+    margin: 120px auto;
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2);
+}
+
+h1 {
+    color: #ff4f9a;
+    font-size: 36px;
+}
+
+p {
+    color: #555;
+    font-size: 18px;
+}
+
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #ff3f96;
+}
+
+.mensagem {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ff4f9a;
+    display: none;
+}
+
+/* Lacinhos */
+.lacinho {
+    position: fixed;
+    font-size: 40px;
+}
+
+.topo-esq {
+    top: 10px;
+    left: 10px;
+}
+
+.topo-dir {
+    top: 10px;
+    right: 10px;
+}
+
+.baixo-esq {
+    bottom: 10px;
+    left: 10px;
+}
+
+.baixo-dir {
+    bottom: 10px;
+    right: 10px;
+}
+function mostrarAmor() {
+    const msg = document.getElementById("mensagem");
+    msg.style.display = "block";
+}
